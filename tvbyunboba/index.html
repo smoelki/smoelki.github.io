@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tvb云播_港剧在线播放平台_高清免费云播资源站</title>
+<meta name="description" content="tvb云播聚合港剧、粤语综艺与经典影视云播资源，支持在线播放与分类筛选，畅看高清港剧与怀旧剧场。">
+<meta name="keywords" content="tvb云播,港剧在线播放,粤语剧集,云播资源,经典港剧">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/tvb-yunbo/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="tvb云播_港剧在线播放平台_高清免费云播资源站">
+<meta property="og:description" content="tvb云播聚合港剧、粤语综艺与经典影视云播资源，支持在线播放与分类筛选，畅看高清港剧与怀旧剧场。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "tvb云播",
+  "alternateName": "TVB云播港剧在线播放",
+  "url": "https://example.com/tvb-yunbo/",
+  "description": "tvb云播聚合港剧、粤语综艺与经典影视云播资源，支持在线播放与分类筛选。",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-03",
+  "publisher": {
+    "@type": "Organization",
+    "name": "tvb云播",
+    "url": "https://example.com/tvb-yunbo/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2e7fb8;
+  --brand-3:#5fb3e0;
+  --accent:#e8a33d;
+  --bg:#f4f7fa;
+  --bg-2:#e9eef4;
+  --ink:#16222e;
+  --ink-2:#42566b;
+  --line:#d5dfe9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(22,34,46,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline}
+ul{padding-left:1.2rem}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;
+}
+.logo::before{
+  content:"";width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-3),var(--brand));
+  box-shadow:0 0 0 4px rgba(95,179,224,.2);
+}
+.nav-toggle{
+  margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:9px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-2)}
+.nav{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:8px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;
+}
+.nav a:hover,.nav a:focus{background:var(--bg-2);color:var(--brand);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.35rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:9px;padding:.45rem .7rem;
+  font-size:.9rem;width:11rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-3);border-color:var(--brand-3)}
+.search-box button{
+  border:0;border-radius:9px;background:var(--brand-2);color:#fff;
+  padding:.45rem .9rem;font-size:.9rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#12293f 0%,#1f4e79 55%,#2e7fb8 100%);
+  color:#fff;padding:4rem 0 3.4rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;
+  border-radius:50%;background:radial-gradient(circle at 35% 35%,rgba(232,163,61,.55),rgba(232,163,61,0) 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero h1{margin:0 0 .9rem;font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;letter-spacing:.5px}
+.hero h1 em{color:var(--accent);font-style:normal}
+.hero p{margin:0 0 1.4rem;color:#dbe8f5;font-size:1rem;max-width:34rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:10px;font-weight:700;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#1b2b3a}
+.btn-primary:hover{background:#f2b659;transform:translateY(-2px);text-decoration:none;color:#1b2b3a}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px);box-shadow:0 18px 40px rgba(0,0,0,.25);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.hero-card h3{margin:.8rem 0 .3rem;font-size:1.05rem}
+.hero-card p{margin:0;font-size:.86rem;color:#cfe0f0}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);
+  border-radius:12px;padding:.9rem 1rem;
+}
+.stat b{display:block;font-size:1.4rem;color:var(--accent)}
+.stat span{font-size:.85rem;color:#d5e4f2}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{max-width:52rem;margin-bottom:1.6rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;color:var(--brand);
+  border-left:5px solid var(--accent);padding-left:.7rem;line-height:1.35;
+}
+.section-head p{margin:0;color:var(--ink-2);font-size:.96rem}
+.alt{background:var(--bg-2)}
+
+/* tags filter */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .95rem;font-size:.88rem;cursor:pointer;font-weight:600;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* cards grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(22,34,46,.16)}
+.card:focus-within{border-color:var(--brand-3)}
+.card-thumb{position:relative}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.badge{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(18,41,63,.85);color:#fff;
+  font-size:.75rem;padding:.15rem .55rem;border-radius:6px;letter-spacing:.4px;
+}
+.card-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.4}
+.card-body p{margin:0;font-size:.86rem;color:var(--ink-2)}
+.card-meta{font-size:.78rem;color:#6c8095;display:flex;gap:.6rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.5rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:8px;
+  padding:.3rem .65rem;font-size:.8rem;cursor:pointer;font-weight:600;
+  transition:all .16s ease;
+}
+.act:hover{border-color:var(--brand-3);color:var(--brand)}
+.act.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.fav.is-on{background:var(--accent);border-color:var(--accent);color:#1b2b3a}
+
+/* intro two-col */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.two-col img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-3);
+  border-radius:10px;padding:.7rem .9rem;font-size:.92rem;color:var(--ink-2);
+}
+.feature-list li b{color:var(--brand)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+.step .num{
+  display:inline-flex;align-items:center;justify-content:center;width:2.2rem;height:2.2rem;
+  border-radius:50%;background:var(--brand);color:#fff;font-weight:800;margin-bottom:.6rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1.02rem;color:var(--brand)}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.9rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{transition:transform .2s ease;color:var(--brand-2);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:24rem;padding-bottom:.9rem}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1.1rem}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow)}
+.news time{font-size:.8rem;color:#6c8095;display:block;margin-bottom:.35rem}
+.news h3{margin:0 0 .5rem;font-size:1rem;color:var(--brand)}
+.news p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+.comment-box h3{margin:0 0 .5rem;color:var(--brand);font-size:1.05rem}
+.comment-box p{margin:0 0 .8rem;font-size:.9rem;color:var(--ink-2)}
+.comment-extra{display:none;margin-top:.9rem;border-top:1px dashed var(--line);padding-top:.8rem}
+.comment-extra.show{display:block;animation:fade .25s ease}
+.comment-item{font-size:.88rem;color:var(--ink-2);padding:.5rem 0;border-bottom:1px dashed var(--line)}
+.comment-item:last-child{border-bottom:0}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* footer */
+.site-footer{background:#12293f;color:#c7d8e8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer a{color:#9dc4e6}
+.site-footer a:hover{color:#fff}
+.footer-links{list-style:none;padding:0;margin:0;display:grid;gap:.35rem;font-size:.88rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;color:#96afc5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+/* toast + backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#12293f;color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,78,121,.35);opacity:0;pointer-events:none;transition:opacity .25s ease;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .two-col{grid-template-columns:1fr;gap:1.4rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:767px){
+  .header-inner{padding:.6rem 0}
+  .nav-toggle{display:block}
+  .nav{display:none;width:100%;flex-direction:column;gap:.2rem;padding:.5rem 0}
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .7rem}
+  .search-box{width:100%;margin-left:0}
+  .search-box input{flex:1;width:auto}
+  .hero{padding:2.6rem 0 2.4rem}
+  .stats{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+}
+@media (min-width:768px){
+  .nav-toggle{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="tvb云播首页">tvb云播</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="mainNav">
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#library">云播片库</a></li>
+        <li><a href="#guide">播放指南</a></li>
+        <li><a href="#news">剧集资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索剧名或年份" aria-label="搜索剧名或年份">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <h1>tvb云播：把<em>港剧黄金年代</em>搬到你手边</h1>
+          <p>tvb云播专注港剧与粤语节目的云播整理，覆盖无线经典剧集、近年新作、粤语综艺和怀旧剧场。打开页面即可按年份、题材和地区筛选，无需安装客户端，桌面与手机都能流畅播放。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#library">进入云播片库</a>
+            <a class="btn btn-ghost" href="#guide">查看播放指南</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="tvb云播首页展示的影院银幕与观众席位画面" loading="lazy">
+          <h3>本周云播焦点：《狮子山下的信》</h3>
+          <p>三十集粤语原创剧集，云播线路已更新至第十四集，支持选集记忆与倍速播放。</p>
+        </div>
+      </div>
+      <div class="stats" aria-label="站内数据概览">
+        <div class="stat"><b>1260+</b><span>tvb云播收录剧集</span></div>
+        <div class="stat"><b>38</b><span>覆盖年度单元</span></div>
+        <div class="stat"><b>4</b><span>云端播放线路</span></div>
+        <div class="stat"><b>24h</b><span>片源巡检更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="library-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="library-title">云播片库：按题材与年份自由筛选</h2>
+        <p>片库收录 tvb云播长期维护的港剧资源，标签从年代、题材到播出渠道依次排列。点击下方标签即可实时筛选卡片，搜索框支持剧名关键词过滤，结果会立刻刷新。</p>
+      </div>
+      <div class="filters" id="tagFilters" role="group" aria-label="片库标签筛选">
+        <button class="chip is-active" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="drama" aria-pressed="false">家族剧</button>
+        <button class="chip" data-tag="costume" aria-pressed="false">古装</button>
+        <button class="chip" data-tag="police" aria-pressed="false">警匪</button>
+        <button class="chip" data-tag="variety" aria-pressed="false">粤语综艺</button>
+        <button class="chip" data-tag="classic" aria-pressed="false">怀旧经典</button>
+      </div>
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="drama" data-name="狮子山下的信">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="港剧《狮子山下的信》中人物在夜晚街头交谈的剧照" loading="lazy">
+            <span class="badge">家族剧</span>
+          </div>
+          <div class="card-body">
+            <h3>狮子山下的信</h3>
+            <p>三代茶餐厅人家的悲欢离合，粤语原声播出，tvb云播更新至第14集。</p>
+            <div class="card-meta"><span>2026</span><span>30集</span><span>粤语</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="128" aria-pressed="false">赞同 <span class="num">128</span></button>
+              <button class="act fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="costume" data-name="金殿风云录">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=700&q=70" alt="古装剧《金殿风云录》中水墨山峦与宫廷意象的画面" loading="lazy">
+            <span class="badge">古装</span>
+          </div>
+          <div class="card-body">
+            <h3>金殿风云录</h3>
+            <p>以宋末朝堂为背景的长篇古装，权谋与情义交织，云播线路完整回放。</p>
+            <div class="card-meta"><span>2024</span><span>40集</span><span>粤语</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="96" aria-pressed="false">赞同 <span class="num">96</span></button>
+              <button class="act fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="police" data-name="湾仔夜巡">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=700&q=70" alt="警匪剧《湾仔夜巡》描绘城市夜间街道灯光与巡逻场景的画面" loading="lazy">
+            <span class="badge">警匪</span>
+          </div>
+          <div class="card-body">
+            <h3>湾仔夜巡</h3>
+            <p>重案组与情报科双线并进，案件节奏紧凑，tvb云播提供高清与标清双线。</p>
+            <div class="card-meta"><span>2025</span><span>25集</span><span>粤语</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="151" aria-pressed="false">赞同 <span class="num">151</span></button>
+              <button class="act fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="variety" data-name="周末揾食团">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=70" alt="粤语综艺《周末揾食团》节目中的餐桌与美食特写" loading="lazy">
+            <span class="badge">粤语综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>周末揾食团</h3>
+            <p>主持人走进街市与老字号，用粤语聊饮食变迁，轻松下饭首选。</p>
+            <div class="card-meta"><span>2026</span><span>52期</span><span>粤语</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="73" aria-pressed="false">赞同 <span class="num">73</span></button>
+              <button class="act fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="classic" data-name="旧机场守望">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=70" alt="怀旧港剧《旧机场守望》以机场跑道与黄昏天空构成的黑白感画面" loading="lazy">
+            <span class="badge">怀旧经典</span>
+          </div>
+          <div class="card-body">
+            <h3>旧机场守望</h3>
+            <p>上世纪九十年代经典台庆剧，修复画质后重新上线，勾起一代人回忆。</p>
+            <div class="card-meta"><span>1994</span><span>32集</span><span>粤语</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="204" aria-pressed="false">赞同 <span class="num">204</span></button>
+              <button class="act fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tag="drama" data-name="海港船务">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=700&q=70" alt="家族剧《海港船务》中的港口货轮与码头吊机" loading="lazy">
+            <span class="badge">家族剧</span>
+          </div>
+          <div class="card-body">
+            <h3>海港船务</h3>
+            <p>家族企业继承与商战题材，取景跨越香港与东南亚多地，云播画质清晰。</p>
+            <div class="card-meta"><span>2023</span><span>28集</span><span>粤语</span></div>
+            <div class="card-actions">
+              <button class="act like" data-count="88" aria-pressed="false">赞同 <span class="num">88</span></button>
+              <button class="act fav" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="value-title">
+    <div class="wrap two-col">
+      <div>
+        <h2 id="value-title" style="font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--brand);border-left:5px solid var(--accent);padding-left:.7rem;margin-top:0">为什么港剧观众更愿意用 tvb云播</h2>
+        <p style="color:var(--ink-2)">看港剧最怕三件事：线路卡顿、字幕错位、看到一半资源失效。tvb云播从片源整理入手，对每一部剧的集数顺序、粤语原声与繁体字幕逐集校对，再用多条云端线路互相备份，让追剧这件事重新变得可以预期。</p>
+        <ul class="feature-list">
+          <li><b>线路冗余：</b>同一中控面板切换主备线路，遇到高峰拥堵可一键换源，观看记录不受影响。</li>
+          <li><b>原声保留：</b>tvb云播默认粤语原声，另附国语配音选项，方便家中长辈一起观看。</li>
+          <li><b>选集记忆：</b>关闭页面后再次打开，自动回到上次播放位置，跨设备同步。</li>
+          <li><b>轻量页面：</b>首页首屏加载控制在两秒内，移动端优先渲染，弱网环境也能打开。</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=900&q=70" alt="tvb云播播放界面在客厅大屏上播放粤语剧集的场景" loading="lazy">
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guide-title">三步看懂 tvb云播的播放流程</h2>
+        <p>从搜索到播放，整个流程不涉及注册与付费环节，也不需要安装任何插件。下面三步覆盖了绝大多数使用场景。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="num">1</span>
+          <h3>检索目标剧集</h3>
+          <p>在顶部搜索框输入剧名、年份或主演姓名，tvb云播会即时过滤片库卡片。也可以直接用下方的题材标签，按家族剧、古装、警匪等分类浏览。</p>
+        </div>
+        <div class="step">
+          <span class="num">2</span>
+          <h3>选择云播线路</h3>
+          <p>进入剧集详情后，页面列出四条以上云端线路，编号越靠前通常是速度越快的主线。若出现缓冲，点击其他线路即可切换，选集位置会被保留。</p>
+        </div>
+        <div class="step">
+          <span class="num">3</span>
+          <h3>收藏并自动续播</h3>
+          <p>点击卡片上的收藏按钮，剧集会进入个人清单；再次观看时从上次停顿处续播。收藏状态保存在本地浏览器，清除缓存前请注意备份剧名。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="news-title">剧集资讯与云播动态</h2>
+        <p>片库每周例行巡检，新上线剧集、修复批次与线路调整都会在这里登记，方便观众了解 tvb云播最近做了什么。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>第十四集上线，主线画质升级</h3>
+          <p>《狮子山下的信》第十四集已在tvb云播完成上线，主线码率提升至1080p，夜景段落噪点明显减少，字幕时间轴重新对齐。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <h3>九十年代经典合集完成修复</h3>
+          <p>怀旧剧场单元新增二十部经典港剧修复版，包括《旧机场守望》在内，画面去隔行与色彩校正均已完成，粤语原声保留完整。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>粤语综艺频道扩容</h3>
+          <p>《周末揾食团》新一季度节目接入tvb云播，同时新增两档街坊访谈类综艺，字幕支持繁简切换，适合家庭共享观看。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-09">2026年11月9日</time>
+          <h3>移动端播放页性能优化</h3>
+          <p>针对中低端安卓设备，tvb云播优化了首屏渲染与图片懒加载策略，播放页首次可交互时间平均缩短约百分之三十。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-title">常见问题</h2>
+        <p>点击问题即可展开答案，内容按观众反馈频率排序，每季度更新一次。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">tvb云播需要注册账号吗？ <span class="arrow">+</span></button>
+          <div class="faq-a"><p>不需要。浏览、筛选与播放全部免注册，收藏与播放记录保存在浏览器本地。换设备时需要重新收藏，但可以通过剧名搜索快速找回。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么不同线路的画质有差别？ <span class="arrow">+</span></button>
+          <div class="faq-a"><p>tvb云播的多条线路来自不同转码批次，主线通常为高清，备份线为标清。网络波动时可优先尝试切换线路，而非反复刷新页面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">粤语原声与国语配音能随时切换吗？ <span class="arrow">+</span></button>
+          <div class="faq-a"><p>可以。播放页音轨菜单中提供粤语原声与国语配音两条音轨，切换后选集进度不会丢失。部分早期经典剧集仅保留粤语原声。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片库中的剧集为什么会下架或更换线路？ <span class="arrow">+</span></button>
+          <div class="faq-a"><p>版权状态与源站策略会不定期调整，tvb云播会在巡检中及时替换失效线路。若某剧集短线，可在剧集资讯中查看说明并关注后续回归通知。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机横屏播放时画面被裁切怎么办？ <span class="arrow">+</span></button>
+          <div class="faq-a"><p>这是浏览器全屏比例适配问题。建议在播放页点击全屏按钮，或在系统设置中允许浏览器旋转。tvb云播的播放器已默认按原始比例自适应显示。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="about-title">关于 tvb云播</h2>
+        <p>我们是一支从小在电视机前看港剧长大的小团队，因为不想让经典剧集停留在模糊的录像带里，于是做了这个云播整理站。</p>
+      </div>
+      <div class="two-col">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="tvb云播团队整理港剧片源时使用的屏幕与剪辑工作台" loading="lazy">
+        <div>
+          <p style="color:var(--ink-2)">tvb云播从二〇一八年起步，最初只是几个爱好者共享的播放列表，后来逐渐演变为按年份、题材分类的稳定片库。我们坚持三条原则：不插播前置广告、不设置强制跳转、不对剧集做任何删减。所有片源在入库前都要经过集数核对、音轨确认与字幕校对，再由人工抽查三个随机片段。</p>
+          <p style="color:var(--ink-2)">目前tvb云播的日常维护包括凌晨档线路巡检、每周画质修复批次，以及每月一次的失效链接清理。观众在页面留下的收藏与赞同数据，会作为我们优先修复剧集的参考依据。如果你发现某部剧集画面与声音不同步，欢迎通过页脚渠道反馈，我们会在下一个巡检周期内处理。</p>
+          <div class="comment-box" style="margin-top:1.2rem">
+            <h3>观众反馈</h3>
+            <p>随机展示近期收到的几条观看反馈，点击按钮可展开更多。</p>
+            <button class="act" id="commentToggle" aria-expanded="false">展开全部反馈</button>
+            <div class="comment-extra" id="commentExtra">
+              <div class="comment-item">“《旧机场守望》修复后被家人认出来了，我妈说像回到了结婚那年。”——来自九龙区观众</div>
+              <div class="comment-item">“备线路在晚高峰确实稳，换源不用重新找集数，这点做得比很多站好。”——来自新界观众</div>
+              <div class="comment-item">“希望多上一些九十年代的单元剧，短小精悍，午休刚好一集。”——来自观众留言</div>
+              <div class="comment-item">“字幕繁简切换很方便，孩子看不懂繁体也能跟着看。”——来自观众留言</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>tvb云播</h3>
+        <p style="font-size:.88rem;margin:0 0 .6rem">港剧、粤语综艺与经典影视的云播整理站。tvb云播持续维护片源质量，为观众提供稳定、原声、无多余跳转的观看体验。</p>
+        <p style="font-size:.85rem;margin:0">关键词：港剧在线播放 · 粤语剧集 · 云播资源 · 经典港剧</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-links">
+          <li><a href="#library">云播片库</a></li>
+          <li><a href="#guide">播放指南</a></li>
+          <li><a href="#news">剧集资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>互动与帮助</h3>
+        <ul class="footer-links">
+          <li><button class="act" id="shareBtn" style="border:0;background:transparent;color:#9dc4e6;padding:0;cursor:pointer">复制本站链接</button></li>
+          <li><button class="act" id="reportBtn" style="border:0;background:transparent;color:#9dc4e6;padding:0;cursor:pointer">反馈片源问题</button></li>
+          <li><a href="#about">关于tvb云播</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 tvb云播 · 内容仅供学习交流，剧集版权归原权利人所有。</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth < 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id], #top');
+  var navLinks = mainNav.querySelectorAll('a');
+  function updateNav(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      if(href === current){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+    document.getElementById('toTop').classList.toggle('show', window.scrollY > 400);
+  }
+  window.addEventListener('scroll', updateNav, {passive:true});
+  updateNav();
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('#tagFilters .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var currentTag = 'all';
+  var searchInput = document.getElementById('searchInput');
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === 'all' || card.dataset.tag === currentTag;
+      var nameOk = !q || card.dataset.name.toLowerCase().indexOf(q) !== -1 || card.textContent.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && nameOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0 && q){
+      toast('未找到与“' + searchInput.value + '”相关的剧集，试试其他关键词');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    if(searchInput.value.trim()){
+      toast('已按关键词“' + searchInput.value.trim() + '”筛选片库');
+      document.getElementById('library').scrollIntoView({behavior:'smooth'});
+    } else {
+      toast('请输入剧名或年份后再搜索');
+    }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.dataset.count, 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){ n--; } else { n++; }
+      btn.dataset.count = n;
+      numEl.textContent = n;
+      btn.setAttribute('aria-pressed', String(!on));
+      btn.classList.toggle('is-on', !on);
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!on));
+      btn.classList.toggle('is-on', !on);
+      btn.textContent = !on ? '已收藏' : '收藏';
+      var card = btn.closest('.card');
+      toast(!on ? '已收藏《' + card.dataset.name + '》' : '已取消收藏《' + card.dataset.name + '》');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentExtra = document.getElementById('commentExtra');
+  commentToggle.addEventListener('click', function(){
+    var open = commentExtra.classList.toggle('show');
+    commentToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    commentToggle.textContent = open ? '收起反馈' : '展开全部反馈';
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('链接已复制，快分享给剧友吧'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制，快分享给剧友吧'); }catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 反馈 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    toast('反馈已收到，tvb云播将在下个巡检周期处理');
+  });
+})();
+</script>
+</body>
+</html>
